@@ -96,7 +96,7 @@
                                 window.location.href=`http://192.168.1.148:3100/frontend/index.html`; //ThePageBook
                             else if (resultData.userData.userApp === 'PersonApp')
                             {
-                                window.location.href=`https://personapp-zd4n.onrender.com/index.html?userData=${userJSON}&src_port=${port}`; //ThePageBook
+                                window.location.href=`https://personapp-zd4n.onrender.com/index.html?userData=${userJSON}&src_port=${port_person}`; //ThePageBook
                                 ///alert(window.location.href);
                             }
                         
@@ -106,7 +106,7 @@
                     
                         }
                          else {
-                            document.location.href=`https://usetheapp.onrender.com/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
+                            document.location.href=`https://usetheapp.onrender.com/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port_person}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
                             //   return;
                         }
 
@@ -147,7 +147,7 @@ $(function() {
         $('#b_primary').on('click', 
 		function(){ 
            // alert('button clicked 3100 ' + src_port + '  ' + port);
-                    document.location.href=`https://usetheapp.onrender.com/createNewAccount.html?src_port=${port}`;
+                    document.location.href=`https://usetheapp.onrender.com/createNewAccount.html?src_port=${port_person}`;
                     });
         });
 //$(function() {
