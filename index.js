@@ -8,7 +8,7 @@ const fs = require('fs').promises;
 const url = require('url');
 
 
-const BACKEND_URL_USER = "https://personapp-zd4n.onrender.com"; // "http://192.168.1.148/:3100";
+const BACKEND_URL_USER = "https://usetheapp.onrender.com"; // "http://192.168.1.148/:3100";
 
 const app = express();
 //const PORT = 3002;
@@ -173,7 +173,7 @@ console.log("login " + login);
 
 //console.log('app.listen');
 app.listen(PORT, () => {
-  console.log(`Live on http://192.168.1.148/:${PORT}`);
+  console.log(`Live on ${BACKEND_URL_USER}/:${PORT}`);
   //console.log(`Home http://localhost:${PORT}`);
   //console.log(`UseTheApp http://localhost:${PORT}/UseTheApp/frontend/`);
   //console.log(`Live on http://localhost:${PORT}/PostItApp/frontend/`);
